@@ -10,7 +10,7 @@ function App() {
   return (
     <>
       <Navbar />
-      {isLogin ? <Pokemons /> : <Login setIsLogin={setIsLogin} />}
+     <Pokemons />
       <Footer />
     </>
   );
